@@ -1,6 +1,6 @@
 {
   "feed": "events",
-  "fetchedAt": "2026-11-26T14:40:51.911Z",
+  "fetchedAt": "2026-11-28T15:13:34.631Z",
   "sourceUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSpM1GYZ-ohq9jHkppGkz4hCx_p3vuCDjekln1apcu1nV2KILUmDeoT3xeLTSprREAXWjiWY8AovP4y/pub?gid=0&single=true&output=csv",
   "itemCount": 25,
   "items": [
@@ -112,7 +112,7 @@
       "location": "Wetzikon",
       "type": "workshop",
       "status": "past",
-      "url": "#workshop-maze-circuit"
+      "url": "/room-for-interaction.html#workshop-maze-circuit"
     },
     {
       "date": "2026-08-29",
@@ -122,7 +122,7 @@
       "location": "Wetzikon",
       "type": "workshop",
       "status": "past",
-      "url": "#workshop-maze-circuit"
+      "url": "/room-for-interaction.html#workshop-maze-circuit"
     },
     {
       "date": "2026-08-25",
